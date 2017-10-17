@@ -4,6 +4,7 @@ This mutiplayer game consists of an Unity client and a Scala server. They commun
 Visualizes the state, handles user input and hides the options that are unavailable.
 - Unity
 - TODO what language to use? C#?
+- TODO alternative:  https://electron.atom.io/ + ScalaJS ?
 - Built for both web and mobile
 - TODO does Unity have something built in for JSON over TCP?
 # Server
