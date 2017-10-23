@@ -23,6 +23,10 @@
 - Bases on contested planets can be captured when all the opponent's army is destroyed.
 - At the base player can create multiple armies to send out and attack.
 
+# Research upgrades
+- Tech trees are per base
+- Tech tree lost when base is captured
+
 # Battles
 
 - There can be multiple battles happening at the same time.
@@ -30,7 +34,7 @@
 - Only the units send out can be used, no new units can be created inside the battle.
 - Player can choose to have the battle resolved by AI.
 - Sending an army across the map takes times. In order of minutes, hours or days for very large distances.
-- After the army has been sent out, at some point in time the battle is "certain". At this point nothing else can interfere with the battle and players can start taking actions. Note that this is **before** the battle actually happens, i.e. takes effect.
+- TODO decide the when the battle starts.
 - If the player takes too long, AI takes over.
 - Player should be notified when a battle is available or when he gets attacked.
 - If there is an option to retreat, it should have a penalty.
@@ -40,3 +44,4 @@
 
 # Ideas/balance tools (Not to be implemented yet)
 - Insurance for bases
+- You have the ability to warp into another army after a delay, if it is in range. The opponent is notified when you try it, and has the ability to retreat.
