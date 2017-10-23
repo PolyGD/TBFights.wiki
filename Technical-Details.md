@@ -2,9 +2,9 @@
 This mutiplayer game consists of an Unity client and a Scala server. They communicate by JSON over TCP. The server also has a database to save persitent state.
 # Client
 Visualizes the state, handles user input and hides the options that are unavailable.
-- Unity
-- TODO what language to use? C#?
-- TODO alternative:  https://electron.atom.io/ + ScalaJS ?
+- ScalaJS
+- https://electron.atom.io/ for packing to mobile (iOS/windows phone)
+- Phone gap ?
 - Built for both web and mobile
 - TODO does Unity have something built in for JSON over TCP?
 # Server
