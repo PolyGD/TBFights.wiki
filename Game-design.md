@@ -11,6 +11,8 @@
 # Planets
 - There is a neutral (haven) planet where you can build one base and not get attacked by players (NoN-PvP).
 - There are contested planets where you can build bases and attack them.
+- TODO Is there factions for PvP (like in WoW)?
+- TODO if there is factions, how many?
 
 # NPCs
 - NPC armies can attack any bases even on neutral planet
