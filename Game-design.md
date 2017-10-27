@@ -50,6 +50,7 @@
 - There should be a reward for winning a battle
 - There an option to retreat. Have to order to retreat first. Troupes leave the battle when they reach the side of the battlefield. TODO Details to be determined.
 - Commander - a unit that gives bonuses to the army, but if it is lost, army retreats.
+- TODO Terrain types. Features like high ground, cover, etc.
 
 # Ideas/balance tools (Not to be implemented yet)
 - Insurance for bases
