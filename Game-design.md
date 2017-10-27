@@ -11,8 +11,15 @@
 # Planets
 - There is a neutral (haven) planet where you can build one base and not get attacked by players (NoN-PvP).
 - There are contested planets where you can build bases and attack them.
-- TODO Is there factions for PvP (like in WoW)?
-- TODO if there is factions, how many?
+
+# Races and factions
+- Races = Factions
+- Can recruit mercenaries from other races.
+- All factions are descended of humans in some why.
+  - Humans who lost humanity - bandits/pirates
+  - Bio
+  - Cyborgs
+- Start with 3 factions.
 
 # NPCs
 - NPC armies can attack any bases even on neutral planet
@@ -42,7 +49,7 @@
 - If there is an option to retreat, it should have a penalty.
 - There should be a reward for winning a battle
 - There an option to retreat. Have to order to retreat first. Troupes leave the battle when they reach the side of the battlefield. TODO Details to be determined.
-
+- Commander - a unit that gives bonuses to the army, but if it is lost, army retreats.
 
 # Ideas/balance tools (Not to be implemented yet)
 - Insurance for bases
