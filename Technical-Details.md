@@ -5,7 +5,9 @@ Visualizes the state, handles user input and hides the options that are unavaila
 - ScalaJS
 - https://electron.atom.io/ for packing to mobile (iOS/windows phone)
 - Phone gap for android
+- TODO Phone gap for all?
 - Built for both web and mobile
+- TODO Feedback submission/ crash reports/ cheats?
 # Server
 Constains most of the game logic.
 - Scala on JVM
