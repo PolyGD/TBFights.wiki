@@ -4,20 +4,22 @@ This mutiplayer game consists of an Unity client and a Scala server. They commun
 Visualizes the state, handles user input and hides the options that are unavailable.
 - ScalaJS
 - https://electron.atom.io/ for packing to mobile (iOS/windows phone)
-- Phone gap ?
+- Phone gap for android
 - Built for both web and mobile
-- TODO does Unity have something built in for JSON over TCP?
 # Server
 Constains most of the game logic.
 - Scala on JVM
-- TODO what framework/ networking library to use? Akka actors?
+- Play framework with actors
 - JSON will be encoded and decoded by Play JSON
 - Uses a database to save the state. Reloads that state on restart.
-- TODO what kind of database to use? SQL or noSQL? H2/mySQL/SQLite/LevelDB/Cassandra etc. ?
+- What kind of database to use? LevelDB
 # Connection
 - JSON messages
-- Transmitted over TCP sockets
+- Transmitted over Websockets
 # Testing
-- TODO ?
-# Deployment
-- TODO VPS on Vultr?
+- uTest ?
+- exploratory testing. I.e. create tests WHEN you want check something (sanity tests).
+- playtesting ?
+ # Deployment
+- VPS on Vultr
+- Docker with dockercompose
