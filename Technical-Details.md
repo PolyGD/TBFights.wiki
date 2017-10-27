@@ -3,6 +3,7 @@ This mutiplayer game consists of an Unity client and a Scala server. They commun
 # Client
 Visualizes the state, handles user input and hides the options that are unavailable.
 - ScalaJS
+- 
 - https://electron.atom.io/ for packing to mobile (iOS/windows phone)
 - Phone gap for android
 - TODO Phone gap for all?
