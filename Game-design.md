@@ -12,6 +12,12 @@
 - There are contested planets where you can build bases and attack them.
 - Procedural generated map
 - The base map is static
+- It should look nice
+- It should support interesting events: i.e. storms
+- It should have regions like resources.
+- Vision: 3 levels: black, explored, visible.
+- Regions visible to all, because it is broadcasted.
+- Intel can be traded.
 ## Safe haven
 - There is a neutral (haven) planet where you can build one base and not get attacked by players (NoN-PvP).
 - There are neutral mobs, that can be attacked
