@@ -12,6 +12,11 @@
 - There is a neutral (haven) planet where you can build one base and not get attacked by players (NoN-PvP).
 - There are contested planets where you can build bases and attack them.
 
+# Maps
+- Battle map
+- Planetary map
+- Starmap
+
 # Races and factions
 - Races = Factions
 - Can recruit mercenaries from other races.
