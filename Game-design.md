@@ -9,8 +9,13 @@
 - TODO the game needs a proper name ... this can wait
 
 # Planets
-- There is a neutral (haven) planet where you can build one base and not get attacked by players (NoN-PvP).
 - There are contested planets where you can build bases and attack them.
+- Procedural generated map
+- The base map is static
+## Safe haven
+- There is a neutral (haven) planet where you can build one base and not get attacked by players (NoN-PvP).
+- There are neutral mobs, that can be attacked
+- Neutral cities - markets, taverns
 
 # Maps
 - Battle map
@@ -36,6 +41,15 @@
 - Player bases can be attacked (raided). I.e. troupes destroyed, resources taken, industry undamaged.
 - Bases on contested planets can be captured when all the opponent's army is destroyed.
 - At the base player can create multiple armies to send out and attack.
+- A single entity that has slots where you choose a building on 
+- On a contested planet you can place outposts within base's the sphere of influence. Outpost can contain less building than an base.
+## Moving base
+- Any player can move base
+- This takes time and reseurces
+- Some buildings are immovable. They can be salvaged or left behind.
+- If someone build a base with stuff left behind, then they gain access to it.
+- Abandoned structures can be also salvaged
+- Abandoned structures may decay and collapse if left unmaintained
 
 # Research upgrades
 - Tech trees are per base
