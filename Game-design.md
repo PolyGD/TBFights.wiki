@@ -50,6 +50,7 @@
 - If someone build a base with stuff left behind, then they gain access to it.
 - Abandoned structures can be also salvaged
 - Abandoned structures may decay and collapse if left unmaintained
+- There will be events concerning abandoned buildings: like bandits taking them over, computers going haywire, mutant structures acting on their own.
 
 # Research upgrades
 - Tech trees are per base
